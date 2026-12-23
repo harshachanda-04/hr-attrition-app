@@ -1,0 +1,127 @@
+# Dual light/dark theme tailored for the HR Attrition Predictor.
+# Teal primary (#0F766E) preserves the app's original brand color with accessible contrast.
+
+[theme]
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 14
+baseFontWeight = 400
+codeFontSize = "13px"
+headingFontSizes = ["28px", "20px", "16px", "15px", "14px", "12px"]
+headingFontWeights = [700, 600, 600, 600, 500, 500]
+metricValueFontSize = "1.85rem"
+metricValueFontWeight = 700
+baseRadius = "0.75rem"
+buttonRadius = "0.55rem"
+showWidgetBorder = true
+showSidebarBorder = true
+linkUnderline = false
+paddingTop = "1rem"
+paddingBottom = "2.5rem"
+
+[theme.sidebar]
+paddingTop = "1rem"
+paddingBottom = "1.5rem"
+
+[theme.light]
+primaryColor = "#0F766E"
+backgroundColor = "#F8FAFB"
+secondaryBackgroundColor = "#EEF3F5"
+codeBackgroundColor = "#EEF3F5"
+textColor = "#142233"
+linkColor = "#0F766E"
+borderColor = "#D7E1E6"
+codeTextColor = "#1E3A47"
+blueColor = "#0B69C7"
+greenColor = "#15803D"
+yellowColor = "#B45309"
+orangeColor = "#C2410C"
+redColor = "#B91C1C"
+violetColor = "#6D28D9"
+grayColor = "#5B6B79"
+chartCategoricalColors = [
+    "#0F766E",
+    "#C2410C",
+    "#0B69C7",
+    "#B45309",
+    "#6D28D9",
+    "#B91C1C",
+    "#15803D",
+    "#5B6B79",
+]
+chartSequentialColors = [
+    "#ECFDF5",
+    "#CCFBF1",
+    "#99F6E4",
+    "#5EEAD4",
+    "#2DD4BF",
+    "#14B8A6",
+    "#0D9488",
+    "#0F766E",
+    "#115E59",
+    "#134E4A",
+]
+dataframeBorderColor = "#D7E1E6"
+dataframeHeaderBackgroundColor = "#EDF2F5"
+dataframeHeaderTextColor = "#334155"
+
+[theme.dark]
+primaryColor = "#0F766E"
+backgroundColor = "#0C1217"
+secondaryBackgroundColor = "#141D24"
+codeBackgroundColor = "#141D24"
+textColor = "#E6EDF2"
+linkColor = "#5EEAD4"
+borderColor = "#24333E"
+codeTextColor = "#CBD5E1"
+blueColor = "#60A5FA"
+greenColor = "#34D399"
+yellowColor = "#FBBF24"
+orangeColor = "#FB923C"
+redColor = "#F87171"
+violetColor = "#A78BFA"
+grayColor = "#94A3B8"
+chartCategoricalColors = [
+    "#2DD4BF",
+    "#FB923C",
+    "#60A5FA",
+    "#FBBF24",
+    "#A78BFA",
+    "#F87171",
+    "#34D399",
+    "#94A3B8",
+]
+chartSequentialColors = [
+    "#0B2A2B",
+    "#103A3B",
+    "#134E4A",
+    "#115E59",
+    "#0F766E",
+    "#0D9488",
+    "#14B8A6",
+    "#2DD4BF",
+    "#5EEAD4",
+    "#99F6E4",
+]
+dataframeBorderColor = "#24333E"
+dataframeHeaderBackgroundColor = "#111A21"
+dataframeHeaderTextColor = "#B6C4D0"
+
+[theme.light.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1F5F7"
+codeBackgroundColor = "#F1F5F7"
+textColor = "#142233"
+borderColor = "#D7E1E6"
+primaryColor = "#0F766E"
+linkColor = "#0F766E"
+
+[theme.dark.sidebar]
+backgroundColor = "#0F171E"
+secondaryBackgroundColor = "#17222B"
+codeBackgroundColor = "#17222B"
+textColor = "#E6EDF2"
+borderColor = "#24333E"
+primaryColor = "#0F766E"
+linkColor = "#5EEAD4"
